@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Not Your Average Conversation | Conversation Card Game</title>
+  <style>
+    /* Reset and base */
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      font-family: 'Georgia', serif;
+      background: #000000;
+      color: #ecd9a5;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      min-height: 100vh;
+      padding: 2rem;
+      line-height: 1.6;
+    }
+    a {
+      color: #940202;
+      text-decoration: none;
+      border-bottom: 2px solid transparent;
+      transition: border-color 0.3s ease;
+      font-weight: 600;
+    }
+    a:hover {
+      border-color: #940202;
+    }
+    .container {
+      max-width: 600px;
+      text-align: center;
+    }
+    header {
+      margin-bottom: 3rem;
+    }
+    .brand {
+      font-size: 1rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: #940202;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+    }
+    h1 {
+      font-size: 2.5rem;
+      font-weight: 400;
+      margin: 0 0 1rem 0;
+      color: #ecd9a5;
+    }
+    .tagline {
+      font-style: italic;
+      font-weight: 300;
+      margin-bottom: 3rem;
+      color: #d6c59b;
+    }
+    p {
+      font-size: 1.125rem;
+      margin-bottom: 2rem;
+      color: #ecd9a5;
+    }
+    .highlight {
+      color: #940202;
+      font-weight: 700;
+    }
+
+    /* Forms and buttons */
+    form {
+      background: #111111;
+      padding: 1.5rem 2rem;
+      margin-bottom: 2rem;
+      border-radius: 0.25rem;
+      box-shadow: 0 0 10px rgba(148, 2, 2, 0.3);
+      text-align: left;
+    }
+    label {
+      display: block;
+      margin-bottom: 0.5rem;
+      font-weight: 600;
+      color: #ecd9a5;
+    }
+    input[type="email"],
+    input[type="text"],
+    input[type="number"] {
+      width: 100%;
+      padding: 0.5rem;
+      font-size: 1rem;
+      border: none;
+      border-radius: 0.25rem;
+      margin-bottom: 1rem;
+    }
+    input[type="email"]:focus,
+    input[type="text"]:focus,
+    input[type="number"]:focus {
+      outline: 2px solid #940202;
+    }
+    .btn {
+      background: #940202;
+      color: #ecd9a5;
+      border: none;
+      padding: 0.75rem 2rem;
+      font-size: 1rem;
+      font-weight: 700;
+      cursor: pointer;
+      border-radius: 0.25rem;
+      box-shadow: 0 4px 12px rgba(148, 2, 2, 0.4);
+      transition: background-color 0.3s ease;
+    }
+    .btn:hover {
+      background: #b30e0e;
+    }
+    .form-title {
+      font-size: 1.25rem;
+      margin-bottom: 1rem;
+      color: #ecd9a5;
+      font-weight: 700;
+      border-bottom: 1px solid #940202;
+      padding-bottom: 0.25rem;
+    }
+
+    footer {
+      margin-top: 4rem;
+      font-size: 0.875rem;
+      color: #777;
+    }
+
+    /* Responsive */
+    @media (max-width: 640px) {
+      body {
+        padding: 1rem;
+      }
+      .container {
+        max-width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container" role="main">
+    <header>
+      <div class="brand" aria-label="Brand name">Black Mango</div>
+      <h1>Not Your Average Conversation</h1>
+      <div class="tagline">Some conversations change you.<br />NYAC invites those moments back in.</div>
+    </header>
+
+    <p>
+      This elegantly simple deck of <span class="highlight">80 gratitude questions</span> is designed to spark meaningful reflection — solo or with others. Slip it into your bag, wallet, or pocket, and take it wherever life happens.
+    </p>
+
+    <p>
+      Gratitude isn’t just a feeling — it’s a practice proven to reduce stress, boost mood, and rewire the brain toward positivity. Whether you’re seeking clarity, calm, or connection, <strong>Not Your Average Conversation</strong> turns ordinary moments into something quietly powerful.
+    </p>
+
+    <p>
+      <strong>Perfect for:</strong> solo reflection, friends at dinner parties, couples, therapy clients — basically, anyone who values meaningful connection.
+    </p>
+
+    <!-- Pre-order form -->
+    <form id="preorder-form" action="https://your-payment-gateway-url.com/checkout" method="POST" target="_blank" aria-label="Pre-order Not Your Average Conversation">
+      <div class="form-title">Pre-order the Game</div>
+      <label for="preorder-name">Name</label>
+      <input type="text" id="preorder-name" name="name" required placeholder="Your full name" />
+
+      <label for="preorder-email">Email</label>
+      <input type="email" id="preorder-email" name="email" required placeholder="Your email address" />
+
+      <label for="quantity">Quantity</label>
+      <input type="number" id="quantity" name="quantity" min="1" max="10" value="1" required />
+
+      <button type="submit" class="btn">Pre-order Now</button>
+      <small style="color:#777; display:block; margin-top:0.5rem;">You will receive an email receipt after purchase.</small>
+    </form>
+
+    <!-- Free Digital Download -->
+    <form id="download-form" action="/download" method="POST" aria-label="Download free digital version">
+      <div class="form-title">Download Free Digital Version</div>
+      <label for="download-email">Email</label>
+      <input type="email" id="download-email" name="email" required placeholder="Your email address" />
+      <button type="submit" class="btn">Get the Free Download</button>
+    </form>
+
+    <!-- Newsletter Signup -->
+    <form id="newsletter-form" action="/newsletter-signup" method="POST" aria-label="Newsletter sign up">
+      <div class="form-title">Join Our Newsletter</div>
+      <label for="newsletter-email">Email</label>
+      <input type="email" id="newsletter-email" name="email" required placeholder="Your email address" />
+      <button type="submit" class="btn">Subscribe</button>
+    </form>
+
+    <footer>
+      &copy; 2025 Black Mango. All rights reserved.
+    </footer>
+  </div>
+
+  <script>
+    // Example: prevent default submission and simulate redirect (for demo purposes)
+    document.getElementById('preorder-form').addEventListener('submit', function(e) {
+      // You would normally send to payment gateway here
+      // For demo, prevent and redirect to thank you page
+      e.preventDefault();
+      alert('Thank you for your pre-order! You will receive a confirmation email shortly.');
+      window.location.href = '/thank-you.html'; // Replace with your thank you page
+    });
+
+    // Example: Download form (simulate email capture and download)
+    document.getElementById('download-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      alert('Thanks! Check your email for the download link.');
+      // Ideally, send email to mailing list backend here
+      // then trigger download or send email
+    });
+
+    // Newsletter sign up (simulate)
+    document.getElementById('newsletter-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      alert('Thanks for subscribing to our newsletter!');
+      // Ideally, connect to mailing service here
+    });
+  </script>
+</body>
+</html>
